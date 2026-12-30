@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Asymmetry"
+  short_description: "Find a non-consensus profit wedge in a crowded market"
+  default_prompt: "Use Business Asymmetry to diagnose this business or market and give me a decisive, contrarian thesis with a wedge, pricing logic, unfair advantage, and kill criteria."
